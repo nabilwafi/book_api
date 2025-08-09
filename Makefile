@@ -2,7 +2,7 @@
 # This Makefile provides convenient commands for development, testing, and deployment
 
 # Variables
-APP_NAME := go-circuit
+APP_NAME := go_book_api
 MAIN_PATH := cmd/main.go
 BUILD_DIR := build
 COVERAGE_DIR := coverage

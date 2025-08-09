@@ -2,8 +2,8 @@ package handler
 
 import (
 	"github.com/gin-gonic/gin"
-	"github.com/nabil/go-circuit/internal/service"
-	"github.com/nabil/go-circuit/pkg/utils"
+	"github.com/nabil/go_book_api/internal/service"
+	"github.com/nabil/go_book_api/pkg/utils"
 )
 
 // QuoteHandler handles HTTP requests related to quotes

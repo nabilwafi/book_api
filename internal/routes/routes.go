@@ -11,12 +11,12 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/nabil/go-circuit/internal/config"
-	"github.com/nabil/go-circuit/internal/handler"
-	"github.com/nabil/go-circuit/internal/logger"
-	"github.com/nabil/go-circuit/internal/metrics"
-	"github.com/nabil/go-circuit/internal/middleware"
-	"github.com/nabil/go-circuit/pkg/utils"
+	"github.com/nabil/go_book_api/internal/config"
+	"github.com/nabil/go_book_api/internal/handler"
+	"github.com/nabil/go_book_api/internal/logger"
+	"github.com/nabil/go_book_api/internal/metrics"
+	"github.com/nabil/go_book_api/internal/middleware"
+	"github.com/nabil/go_book_api/pkg/utils"
 )
 
 // RouterDependencies contains all dependencies needed for routing

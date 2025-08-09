@@ -17,7 +17,7 @@ The application now includes comprehensive logging and metrics collection to mon
 #### Elasticsearch
 - **Purpose**: Store and index application logs
 - **Port**: 9200
-- **Index**: `go-circuit-logs`
+- **Index**: `go_book_api_logs`
 
 #### Kibana
 - **Purpose**: Visualize and search logs
@@ -68,7 +68,7 @@ The application now includes comprehensive logging and metrics collection to mon
 ```bash
 # Elasticsearch Configuration
 ELASTICSEARCH_URL=http://localhost:9200
-ELASTICSEARCH_INDEX=go-circuit-logs
+ELASTICSEARCH_INDEX=go_book_api_logs
 
 # Logging Configuration
 LOG_LEVEL=info
@@ -106,7 +106,7 @@ LOG_FORMAT=json
 
 1. Open Kibana at http://localhost:5601
 2. Go to "Stack Management" > "Index Patterns"
-3. Create index pattern: `go-circuit-logs*`
+3. Create index pattern: `go_book_api_logs*`
 4. Set time field: `@timestamp`
 5. Go to "Discover" to view logs
 
@@ -125,7 +125,7 @@ LOG_FORMAT=json
   "@timestamp": "2024-01-15T10:30:00Z",
   "level": "info",
   "message": "API request processed",
-  "service": "go-circuit-breaker",
+  "service": "go_book_api",
   "method": "GET",
   "path": "/api/books",
   "status_code": 200,
@@ -142,7 +142,7 @@ LOG_FORMAT=json
   "@timestamp": "2024-01-15T10:30:00Z",
   "level": "debug",
   "message": "Database query executed",
-  "service": "go-circuit-breaker",
+  "service": "go_book_api",
   "query": "SELECT * FROM books WHERE id = $1",
   "query_time_ms": 12.5
 }
@@ -154,8 +154,8 @@ LOG_FORMAT=json
   "@timestamp": "2024-01-15T10:30:00Z",
   "level": "error",
   "message": "Error occurred",
-  "service": "go-circuit-breaker",
-  "error": "database connection failed",
+  "service": "go_book_api",
+   "error": "database connection failed",
   "context": "user registration",
   "user_id": "123"
 }

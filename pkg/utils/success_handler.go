@@ -4,7 +4,7 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
-	"github.com/nabil/go-circuit/internal/model"
+	"github.com/nabil/go_book_api/internal/model"
 )
 
 // SuccessHandler provides reusable success response functions

@@ -3,10 +3,10 @@ package service
 import (
 	"errors"
 
-	"github.com/nabil/go-circuit/internal/dto"
-	"github.com/nabil/go-circuit/internal/model"
-	"github.com/nabil/go-circuit/internal/repository"
-	"github.com/nabil/go-circuit/pkg/utils"
+	"github.com/nabil/go_book_api/internal/dto"
+	"github.com/nabil/go_book_api/internal/model"
+	"github.com/nabil/go_book_api/internal/repository"
+	"github.com/nabil/go_book_api/pkg/utils"
 )
 
 // UserService defines the interface for user service operations

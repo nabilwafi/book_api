@@ -4,8 +4,8 @@ import (
 	"time"
 
 	"github.com/jmoiron/sqlx"
-	"github.com/nabil/go-circuit/internal/model"
-	"github.com/nabil/go-circuit/pkg/utils"
+	"github.com/nabil/go_book_api/internal/model"
+	"github.com/nabil/go_book_api/pkg/utils"
 )
 
 // BookRepository defines the interface for book repository operations

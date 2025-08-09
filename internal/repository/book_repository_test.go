@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/nabil/go-circuit/internal/model"
-	"github.com/nabil/go-circuit/internal/testutils"
+	"github.com/nabil/go_book_api/internal/model"
+	"github.com/nabil/go_book_api/internal/testutils"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/suite"
 )

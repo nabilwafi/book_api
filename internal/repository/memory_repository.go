@@ -5,8 +5,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/nabil/go-circuit/internal/model"
-	"github.com/nabil/go-circuit/pkg/utils"
+	"github.com/nabil/go_book_api/internal/model"
+	"github.com/nabil/go_book_api/pkg/utils"
 )
 
 // In-memory implementations for testing

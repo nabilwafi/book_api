@@ -534,7 +534,7 @@
   "timepicker": {},
   "timezone": "",
   "title": "Go Circuit Breaker Dashboard",
-  "uid": "go-circuit-dashboard",
+  "uid": "go_book_api_dashboard",
   "version": 1,
   "weekStart": ""
 }

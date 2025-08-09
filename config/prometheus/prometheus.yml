@@ -13,7 +13,7 @@ scrape_configs:
       - targets: ['localhost:9090']
 
   # Go Circuit Breaker Application
-  - job_name: 'go-circuit-app'
+  - job_name: 'go_book_api_app'
     static_configs:
       - targets: ['app:8080']
     metrics_path: '/metrics'

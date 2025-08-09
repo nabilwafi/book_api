@@ -4,8 +4,8 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/nabil/go-circuit/internal/logger"
-	"github.com/nabil/go-circuit/internal/metrics"
+	"github.com/nabil/go_book_api/internal/logger"
+	"github.com/nabil/go_book_api/internal/metrics"
 )
 
 // LoggingMiddleware creates a middleware for logging HTTP requests

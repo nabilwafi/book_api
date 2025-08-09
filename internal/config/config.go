@@ -270,7 +270,7 @@ func LoadConfig() (*Config, error) {
 
 		// Elasticsearch configuration
 		ElasticsearchURL:      getEnv("ELASTICSEARCH_URL", "http://localhost:9200"),
-		ElasticsearchIndex:    getEnv("ELASTICSEARCH_INDEX", "go-circuit-logs"),
+		ElasticsearchIndex:    getEnv("ELASTICSEARCH_INDEX", "go_book_api_logs"),
 		ElasticsearchUsername: getEnv("ELASTICSEARCH_USERNAME", ""),
 		ElasticsearchPassword: getEnv("ELASTICSEARCH_PASSWORD", ""),
 		ElasticsearchEnabled:  elasticsearchEnabled,

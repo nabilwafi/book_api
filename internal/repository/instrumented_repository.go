@@ -3,9 +3,9 @@ package repository
 import (
 	"time"
 
-	"github.com/nabil/go-circuit/internal/logger"
-	"github.com/nabil/go-circuit/internal/metrics"
-	"github.com/nabil/go-circuit/internal/model"
+	"github.com/nabil/go_book_api/internal/logger"
+	"github.com/nabil/go_book_api/internal/metrics"
+	"github.com/nabil/go_book_api/internal/model"
 )
 
 // InstrumentedUserRepository wraps UserRepository with logging and metrics

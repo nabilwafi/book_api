@@ -7,14 +7,14 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
-	"github.com/nabil/go-circuit/internal/config"
-	"github.com/nabil/go-circuit/internal/handler"
-	"github.com/nabil/go-circuit/internal/logger"
-	"github.com/nabil/go-circuit/internal/metrics"
-	"github.com/nabil/go-circuit/internal/middleware"
-	"github.com/nabil/go-circuit/internal/repository"
-	"github.com/nabil/go-circuit/internal/routes"
-	"github.com/nabil/go-circuit/internal/service"
+	"github.com/nabil/go_book_api/internal/config"
+	"github.com/nabil/go_book_api/internal/handler"
+	"github.com/nabil/go_book_api/internal/logger"
+	"github.com/nabil/go_book_api/internal/metrics"
+	"github.com/nabil/go_book_api/internal/middleware"
+	"github.com/nabil/go_book_api/internal/repository"
+	"github.com/nabil/go_book_api/internal/routes"
+	"github.com/nabil/go_book_api/internal/service"
 )
 
 func main() {

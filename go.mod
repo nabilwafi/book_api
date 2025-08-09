@@ -1,4 +1,4 @@
-module github.com/nabil/go-circuit
+module github.com/nabil/go_book_api
 
 go 1.24.5
 

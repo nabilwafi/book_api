@@ -5,7 +5,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: go-circuit-app
+    container_name: go_book_api_app
     ports:
       - "8080:8080"
     depends_on:
@@ -22,16 +22,16 @@ services:
       - REDIS_PASSWORD=
       - SERVER_PORT=8080
       - ELASTICSEARCH_URL=http://elasticsearch:9200
-      - ELASTICSEARCH_INDEX=go-circuit-logs
+      - ELASTICSEARCH_INDEX=go_book_api_logs
       - LOG_LEVEL=info
       - LOG_FORMAT=json
     networks:
-      - go-circuit-network
+      - go_book_api_network
     restart: unless-stopped
 
   postgres:
     image: postgres:15-alpine
-    container_name: go-circuit-postgres
+    container_name: go_book_api_postgres
     ports:
       - "5432:5432"
     environment:
@@ -41,24 +41,24 @@ services:
     volumes:
       - postgres-data:/var/lib/postgresql/data
     networks:
-      - go-circuit-network
+      - go_book_api_network
     restart: unless-stopped
 
   redis:
     image: redis:7-alpine
-    container_name: go-circuit-redis
+    container_name: go_book_api_redis
     ports:
       - "6379:6379"
     volumes:
       - redis-data:/data
     networks:
-      - go-circuit-network
+      - go_book_api_network
     restart: unless-stopped
 
   # Elasticsearch for logging
   elasticsearch:
     image: docker.elastic.co/elasticsearch/elasticsearch:8.11.0
-    container_name: go-circuit-elasticsearch
+    container_name: go_book_api_elasticsearch
     environment:
       - discovery.type=single-node
       - xpack.security.enabled=false
@@ -69,7 +69,7 @@ services:
     volumes:
       - elasticsearch_data:/usr/share/elasticsearch/data
     networks:
-      - go-circuit-network
+      - go_book_api_network
     restart: unless-stopped
     healthcheck:
       test: ["CMD-SHELL", "curl -f http://localhost:9200/_cluster/health || exit 1"]
@@ -80,7 +80,7 @@ services:
   # Kibana for log visualization
   kibana:
     image: docker.elastic.co/kibana/kibana:8.11.0
-    container_name: go-circuit-kibana
+    container_name: go_book_api_kibana
     environment:
       - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
       - xpack.security.enabled=false
@@ -90,7 +90,7 @@ services:
       elasticsearch:
         condition: service_healthy
     networks:
-      - go-circuit-network
+      - go_book_api_network
     restart: unless-stopped
     healthcheck:
       test: ["CMD-SHELL", "curl -f http://localhost:5601/api/status || exit 1"]
@@ -101,7 +101,7 @@ services:
   # Prometheus for metrics collection
   prometheus:
     image: prom/prometheus:latest
-    container_name: go-circuit-prometheus
+    container_name: go_book_api_prometheus
     ports:
       - "9090:9090"
     volumes:
@@ -115,13 +115,13 @@ services:
       - '--storage.tsdb.retention.time=200h'
       - '--web.enable-lifecycle'
     networks:
-      - go-circuit-network
+      - go_book_api_network
     restart: unless-stopped
 
   # Grafana for metrics visualization
   grafana:
     image: grafana/grafana:latest
-    container_name: go-circuit-grafana
+    container_name: go_book_api_grafana
     ports:
       - "3000:3000"
     environment:
@@ -132,11 +132,11 @@ services:
     depends_on:
       - prometheus
     networks:
-      - go-circuit-network
+      - go_book_api_network
     restart: unless-stopped
 
 networks:
-  go-circuit-network:
+  go_book_api_network:
     driver: bridge
 
 volumes:

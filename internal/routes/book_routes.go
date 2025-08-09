@@ -2,8 +2,8 @@ package routes
 
 import (
 	"github.com/gin-gonic/gin"
-	"github.com/nabil/go-circuit/internal/handler"
-	"github.com/nabil/go-circuit/internal/middleware"
+	"github.com/nabil/go_book_api/internal/handler"
+	"github.com/nabil/go_book_api/internal/middleware"
 )
 
 // RegisterBookRoutes registers all book-related routes

@@ -10,11 +10,11 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/nabil/go-circuit/internal/dto"
-	"github.com/nabil/go-circuit/internal/handler"
-	"github.com/nabil/go-circuit/internal/repository"
-	"github.com/nabil/go-circuit/internal/service"
-	"github.com/nabil/go-circuit/internal/testutils"
+	"github.com/nabil/go_book_api/internal/dto"
+	"github.com/nabil/go_book_api/internal/handler"
+	"github.com/nabil/go_book_api/internal/repository"
+	"github.com/nabil/go_book_api/internal/service"
+	"github.com/nabil/go_book_api/internal/testutils"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/suite"
 )

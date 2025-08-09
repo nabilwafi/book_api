@@ -11,9 +11,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
-	"github.com/nabil/go-circuit/internal/model"
-	"github.com/nabil/go-circuit/internal/testutils"
-	"github.com/nabil/go-circuit/pkg/utils"
+	"github.com/nabil/go_book_api/internal/model"
+	"github.com/nabil/go_book_api/internal/testutils"
+	"github.com/nabil/go_book_api/pkg/utils"
 )
 
 // MockRedisClient is a mock implementation of Redis client

@@ -2,7 +2,7 @@ package mocks
 
 import (
 	"github.com/stretchr/testify/mock"
-	"github.com/nabil/go-circuit/internal/dto"
+	"github.com/nabil/go_book_api/internal/dto"
 )
 
 // MockBookService is a mock implementation of BookService

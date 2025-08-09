@@ -5,7 +5,7 @@ import (
 	"strings"
 
 	"github.com/gin-gonic/gin"
-	"github.com/nabil/go-circuit/pkg/utils"
+	"github.com/nabil/go_book_api/pkg/utils"
 )
 
 // AuthMiddleware is a middleware for JWT authentication

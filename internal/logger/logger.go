@@ -103,7 +103,7 @@ func (hook *ElasticsearchHook) Fire(entry *logrus.Entry) error {
 		Timestamp: entry.Time,
 		Level:     entry.Level.String(),
 		Message:   entry.Message,
-		Service:   "go-circuit-breaker",
+		Service:   "go_book_api",
 		Fields:    make(map[string]interface{}),
 	}
 

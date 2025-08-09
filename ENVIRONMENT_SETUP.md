@@ -140,14 +140,14 @@ docker-compose down
 ### Production Deployment
 ```bash
 # Build production image
-docker build -t go-circuit:prod .
+docker build -t go_book_api:prod .
 
 # Run with production environment
 docker run -d \
-  --name go-circuit-prod \
+  --name go_book_api_prod \
   --env-file .env.production \
   -p 8080:8080 \
-  go-circuit:prod
+  go_book_api:prod
 ```
 
 ### Testing with Docker
@@ -342,19 +342,19 @@ RATE_LIMIT_WINDOW=60s
 ### Database Backup
 ```bash
 # Create backup
-docker exec go-circuit-postgres pg_dump -U postgres go_circuit_db > backup.sql
+docker exec go_book_api_postgres pg_dump -U postgres go_circuit_db > backup.sql
 
 # Restore backup
-docker exec -i go-circuit-postgres psql -U postgres go_circuit_db < backup.sql
+docker exec -i go_book_api_postgres psql -U postgres go_circuit_db < backup.sql
 ```
 
 ### Redis Backup
 ```bash
 # Create backup
-docker exec go-circuit-redis redis-cli BGSAVE
+docker exec go_book_api_redis redis-cli BGSAVE
 
 # Copy backup file
-docker cp go-circuit-redis:/data/dump.rdb ./redis-backup.rdb
+docker cp go_book_api_redis:/data/dump.rdb ./redis-backup.rdb
 ```
 
 ## Contributing
