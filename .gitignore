@@ -1,0 +1,48 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+
+# Environment variables
+.env
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Compiled binary
+main
+/bin/
+
+# Log files
+*.log
+
+# Docker volumes
+data/
+
+# RSA Keys for JWT (exclude production keys but allow test keys)
+keys/jwt_private_key.pem
+keys/jwt_public_key.pem
+# Allow test keys for CI/CD
+!keys/test_jwt_private_key.pem
+!keys/test_jwt_public_key.pem
